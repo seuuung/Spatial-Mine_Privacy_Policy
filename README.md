@@ -1,1 +1,1 @@
-# Spatial-Mine_Privacy_Policy
+# Privacy_Policy
